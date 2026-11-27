@@ -16,7 +16,41 @@
 <meta property="og:image:height" content="820">
 <meta name="twitter:card" content="summary_large_image">
 <meta name="twitter:image" content="../../../nikhilwedsjamana.ecardwala.com/og.jpg">
-<link rel="stylesheet" href="style.css"></head><body>
+<link rel="stylesheet" href="style.css">
+
+<script>
+(function () {
+
+    const allowedDomains = [
+        "reachmeonline.co.in",
+        "www.reachmeonline.co.in"
+    ];
+
+    const currentDomain = window.location.hostname;
+
+    // Allow local editing
+    if (
+        window.location.protocol === "file:" ||
+        currentDomain === "localhost" ||
+        currentDomain === "127.0.0.1"
+    ) {
+        return;
+    }
+
+    // Block unauthorized domains
+    if (!allowedDomains.includes(currentDomain)) {
+
+        window.location.replace(
+            "https://reachmeonline.co.in/ecards24/"
+        );
+
+    }
+
+})();
+</script>
+
+
+</head><body>
 <audio id="bgm" loop preload="none"></audio><button id="musicToggle" type="button" aria-label="Music on/off">♫ OFF</button>
 <svg width="0" height="0" style="position:absolute" aria-hidden="true"><defs>
 <linearGradient id="gp" x1="0" y1="1" x2="0" y2="0"><stop offset="0" stop-color="#e45a86"/><stop offset="1" stop-color="#fbc1d3"/></linearGradient>
@@ -127,5 +161,44 @@
 
 <script src="config.js"></script>
 <script src="app.js"></script>
+
+
+
+<!-- START BASIC CODE PROTECTION -->
+
+<script>
+    // Disable Right Click
+    document.addEventListener('contextmenu', function(e) {
+        e.preventDefault();
+    });
+
+    // Disable common developer shortcuts
+    document.addEventListener('keydown', function(e) {
+
+        const key = e.key.toLowerCase();
+
+        if (
+            key === 'f12' ||
+            (e.ctrlKey && e.shiftKey && 
+                ['i', 'j', 'c'].includes(key)) ||
+            (e.ctrlKey && ['u', 's'].includes(key))
+        ) {
+            e.preventDefault();
+        }
+
+    });
+
+    // Disable Image Dragging
+    document.addEventListener('dragstart', function(e) {
+        if (e.target.tagName === 'IMG') {
+            e.preventDefault();
+        }
+    });
+</script>
+
+<!-- END BASIC CODE PROTECTION -->
+
+
+
 </body>
 </html>
