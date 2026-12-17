@@ -1,0 +1,1 @@
+WhatsApp preview: og:image and og:url assume https://reachmeonline.co.in/Invitation/wedbisenfamily/ . If deploying elsewhere, replace these two absolute URLs in index.html. Public HTTPS access is required. Map links use venue searches, not verified pins. Calendar links use start time only (end time not supplied).
