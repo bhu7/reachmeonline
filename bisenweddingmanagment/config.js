@@ -1,6 +1,4 @@
-// A dedicated Supabase project is required for family sync.
-// Browser-safe publishable key (or legacy anon key) only. NEVER service_role or secret key.
 window.WEDDING_CONFIG = {
-  url: "",
-  key: ""
+  url: "https://ueabvjmzdwuwhcfeshlr.supabase.co",
+  key: "sb_publishable_nUVatbtvEkJkWB4E6o_Y2g_ndfjWB-d"
 };
